@@ -32,6 +32,12 @@ Asimismo, se realizaron experimentos para evaluar el rendimiento del procesamien
 | Parquet | Almacenamiento de datos procesados |
 | Git y GitHub | Control de versiones y colaboración |
 
+Alcance tecnológico
+
+El proyecto se desarrolló utilizando Python, PySpark, Pandas y Power BI. No se implementaron scripts SQL ni consultas mediante un sistema gestor de bases de datos relacional, ya que el procesamiento y la transformación de los datos se realizaron directamente mediante los scripts de Python y Apache Spark.
+
+El almacenamiento de los datos procesados se realizó en formato Parquet, mientras que Power BI se utilizó para el modelado y la visualización de la información.
+
 ## 4. Estructura del proyecto
 
 ```text
